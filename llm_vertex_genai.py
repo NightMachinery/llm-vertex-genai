@@ -10,6 +10,9 @@ from pydantic import Field
 # Source: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models
 DEFAULT_MODELS = [
     'gemini-4-argon',
+    'gemini-4-carbon',
+    'gemini-4-neon',
+    'gemini-4-hydrogen',
     'gemini-3.8-flash',
     'gemini-3.1-pro-preview',
     'gemini-3-flash-preview',

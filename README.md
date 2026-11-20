@@ -40,7 +40,7 @@ llm -m vertex-gemini-4-argon -o thinking_level high "Prove that sqrt(2) is irrat
 llm chat -m vertex-gemini-3.8-flash
 ```
 
-Built-in models: `gemini-4-argon`, `gemini-3.8-flash`, `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-2.5-flash-lite`. Register more, comma-separated, each one becoming `vertex-<id>`:
+Built-in models: `gemini-4-argon`, `gemini-4-carbon`, `gemini-4-neon`, `gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-3.1-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-2.5-flash-lite`. Register more, comma-separated, each one becoming `vertex-<id>`:
 
 ```terminal
 export LLM_VERTEX_MODELS=gemini-next-preview,another-model-id

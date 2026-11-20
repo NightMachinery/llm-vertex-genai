@@ -18,6 +18,7 @@ def registered(monkeypatch, extra=None):
 def test_default_models_registered(monkeypatch):
     ids = registered(monkeypatch)
     assert 'vertex-gemini-3.8-flash' in ids
+    assert 'vertex-gemini-4-hydrogen' in ids
     assert all(i.startswith('vertex-') for i in ids)
 
 
